@@ -1,16 +1,22 @@
-# Saldo do mês
+# Saldo do Mês
 
-Página para testar como mudanças nas despesas alteram o saldo mensal. O exemplo começa com uma renda fictícia de R$ 2.000,00 e quatro categorias de gasto.
+Calculadora de orçamento mensal em HTML, CSS e JavaScript. Altere a renda ou os gastos com moradia, alimentação, transporte e outras despesas para ver quanto sobra ou falta no fim do mês.
+
+O exemplo começa com R$ 2.000,00 de renda e R$ 1.500,00 de despesas. Se você aumentar o gasto com transporte de R$ 200,00 para R$ 300,00, o saldo cairá de R$ 500,00 para R$ 400,00.
 
 ![Orçamento de exemplo](demo.png)
 
 ## Como usar
 
-Baixe o repositório, mantenha os arquivos juntos e abra `index.html` em um navegador. Digite valores sem separador de milhar, como 1250,50. As alterações ficam na memória da página.
+1. [Baixe o projeto em ZIP](https://github.com/Lushen16/saldo-do-mes/archive/refs/heads/main.zip) e extraia a pasta.
+2. Abra `index.html` no navegador. Não é preciso instalar dependências.
+3. Digite um valor sem separador de milhar, como `1250,50`. O resultado muda enquanto você digita.
+
+Os dados ficam na memória da página. Recarregar a página restaura os valores de exemplo.
 
 ## Decisões técnicas
 
-HTML, CSS e JavaScript sem dependências. O cálculo usa centavos inteiros. A interface aceita vírgula ou ponto decimal, identifica o primeiro campo inválido e omite o percentual quando a renda é zero.
+O cálculo usa centavos inteiros para evitar erros de arredondamento. A interface aceita vírgula ou ponto decimal, identifica o primeiro campo inválido e omite o percentual quando a renda é zero.
 
 ## Teste manual
 
