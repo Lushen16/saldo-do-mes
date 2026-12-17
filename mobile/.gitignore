@@ -1,0 +1,15 @@
+node_modules/
+dist/
+src-tauri/target/
+src-tauri/gen/
+*.keystore
+*.jks
+*.properties
+.env*
+*.p12
+*.dpapi
+*.aab
+*.apk
+*.sqlite*
+*.pem
+*.key
